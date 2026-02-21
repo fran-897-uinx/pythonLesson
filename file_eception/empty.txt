@@ -1,0 +1,13 @@
+This was writen from file.py empty.txt arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31: wsgjygsd,gbsmhjgfhtvnsdhchhgsdhgsdThis was writen from file.py empty.txt arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31: wsgjygsd,gbsmhjgfhtvnsdhchhgsdhgsdThis was writen from file.py empty.txt arj=01;31:*.taz=01;31:* 
+.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31: wsgjygsd,gbsmhjgfhtvnsdhchhgsdhgsd
+This was writen from file.py empty.txt arThis was writen from file.py empty.txt arj=01;31:*.taz=01;31:* 
+.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31: wsgjygsd,gbsmhjgfhtvnsdhchhgsdhgsd
+This was writen from file.py empty.txt arThis was writen from file.py empty.txt arj=01;31:*.taz=01;31:* 
+.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31: wsgjygsd,gbsmhjgfhtvnsdhchhgsdhgsd
+This was writen from file.py empty.txt arThis was writen from file.py empty.txt arj=01;31:*.taz=01;31:* 
+.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31: wsgjygsd,gbsmhjgfhtvnsdhchhgsdhgsd
+This was writen from file.py empty.txt arThis was writen from file.py empty.txt arj=01;31:*.taz=01;31:* 
+.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31: wsgjygsd,gbsmhjgfhtvnsdhchhgsdhgsd
+This was writen from file.py empty.txt arThis was writen from file.py empty.txt arj=01;31:*.taz=01;31:* 
+.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31: wsgjygsd,gbsmhjgfhtvnsdhchhgsdhgsd
+This was writen from file.py empty.txt ar

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .card{
+        position: relative;
+        display: flex;
+        inline-size: 190px;
+        color: white;
+        block-size: 254px;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        border-radius: 15px;
+        /* transition: all 3s linear; */
+    }
+    .card::before{
+        content: "";
+        position: absolute;
+        inline-size: 100px;
+        block-size: 130%;
+        /* background-image: 
+            linear-gradient(180deg, #ff00c8, cyan); */
+        animation: animate 4s linear infinite;
+        transition: all .3s linear;
+        border-radius: 12px;
+    }
+    .card::after{
+        content: "";
+        position: absolute;
+        inset: 5px;
+        background: rgb(70, 63, 63);
+        border-radius: 15px;
+    }
+
+    @keyframes animate {
+        from {
+            transform: rotate(0deg);
+            background-color: rgb(121, 207, 128);
+        }
+        to{
+            background-color: rgb(16, 23, 82);
+            transform:  rotate(360deg);
+        }
+    }
+</style>
+<body>
+    <div class="card">
+        <h2>card</h2>
+    </div>
+</body>
+</html>

@@ -1,0 +1,649 @@
+[
+    {
+        "label": "collections",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "collections",
+        "description": "collections",
+        "detail": "collections",
+        "documentation": {}
+    },
+    {
+        "label": "SequenceMatcher",
+        "importPath": "difflib",
+        "description": "difflib",
+        "isExtraImport": true,
+        "detail": "difflib",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "os",
+        "description": "os",
+        "isExtraImport": true,
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "os",
+        "description": "os",
+        "isExtraImport": true,
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "platform",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "platform",
+        "description": "platform",
+        "detail": "platform",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "shelve",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "shelve",
+        "description": "shelve",
+        "detail": "shelve",
+        "documentation": {}
+    },
+    {
+        "label": "shutil",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "shutil",
+        "description": "shutil",
+        "detail": "shutil",
+        "documentation": {}
+    },
+    {
+        "label": "shutil,zipfile",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "shutil.zipfile",
+        "description": "shutil.zipfile",
+        "detail": "shutil.zipfile",
+        "documentation": {}
+    },
+    {
+        "label": "csv",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "csv",
+        "description": "csv",
+        "detail": "csv",
+        "documentation": {}
+    },
+    {
+        "label": "math",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "math",
+        "description": "math",
+        "detail": "math",
+        "documentation": {}
+    },
+    {
+        "label": "random",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "random",
+        "description": "random",
+        "detail": "random",
+        "documentation": {}
+    },
+    {
+        "label": "string",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "string",
+        "description": "string",
+        "detail": "string",
+        "documentation": {}
+    },
+    {
+        "label": "hashlib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "hashlib",
+        "description": "hashlib",
+        "detail": "hashlib",
+        "documentation": {}
+    },
+    {
+        "label": "test",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "test",
+        "description": "test",
+        "detail": "test",
+        "documentation": {}
+    },
+    {
+        "label": "unittest",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "unittest",
+        "description": "unittest",
+        "detail": "unittest",
+        "documentation": {}
+    },
+    {
+        "label": "userDetails",
+        "importPath": "test_app",
+        "description": "test_app",
+        "isExtraImport": true,
+        "detail": "test_app",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "psutil",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "psutil",
+        "description": "psutil",
+        "detail": "psutil",
+        "documentation": {}
+    },
+    {
+        "label": "platform,",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "platform.",
+        "description": "platform.",
+        "detail": "platform.",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "turtle",
+        "description": "turtle",
+        "isExtraImport": true,
+        "detail": "turtle",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "colorsys",
+        "description": "colorsys",
+        "isExtraImport": true,
+        "detail": "colorsys",
+        "documentation": {}
+    },
+    {
+        "label": "sen",
+        "kind": 5,
+        "importPath": "Advances.DataAlgorithms.data",
+        "description": "Advances.DataAlgorithms.data",
+        "peekOfCode": "sen = \"Well this is the Main Problem. and This friend of my is so mad\"\n## Accessing Counts\nimport collections\nc = collections.Counter(sen)\nfor words in c:\n    print('{} : {}'.format(words, c[words]))",
+        "detail": "Advances.DataAlgorithms.data",
+        "documentation": {}
+    },
+    {
+        "label": "c",
+        "kind": 5,
+        "importPath": "Advances.DataAlgorithms.data",
+        "description": "Advances.DataAlgorithms.data",
+        "peekOfCode": "c = collections.Counter(sen)\nfor words in c:\n    print('{} : {}'.format(words, c[words]))",
+        "detail": "Advances.DataAlgorithms.data",
+        "documentation": {}
+    },
+    {
+        "label": "###1.1.4",
+        "kind": 5,
+        "importPath": "Advances.text",
+        "description": "Advances.text",
+        "peekOfCode": "###1.1.4 = Formatter the use of format in string\n# ### 1.1.5 Constants\n# import inspect\n# import string\n# def true_str(value):\n#     return isinstance(value, str)\n# for name, value in inspect.getmembers(string, true_str):\n#     if name.startswith('_'):\n#         continue\n#     print('%s=%r\\n' % (name, value))",
+        "detail": "Advances.text",
+        "documentation": {}
+    },
+    {
+        "label": "sampleText",
+        "kind": 5,
+        "importPath": "Advances.text",
+        "description": "Advances.text",
+        "peekOfCode": "sampleText = \"\"\"\nThe textwrap module can be used to format text for output in\nsituations where pretty-printing is desired. It offers\nprogrammatic functionality similar to the paragraph wrapping\nor filling features found in many text editors.\n\"\"\"\n# #1.2.2 Filling Paragraphs\n# import textwrap\n# print(textwrap.fill(sampleText, width=50))\n# #1.2.3 Removing Existing Indentation",
+        "detail": "Advances.text",
+        "documentation": {}
+    },
+    {
+        "label": "sentence",
+        "kind": 5,
+        "importPath": "Advances.text",
+        "description": "Advances.text",
+        "peekOfCode": "sentence = \"Well this is the Main Problem. and This friend of my is so mad\"\n# check = re.search(pattern, sentence)\n# b = check.start()\n# e = check.end()\n# print(f\"found item ({check.re.pattern})  began from {b} and ended at ended at {e}\")\n## 1.3.2 Compiling Experssions \n# --------------------------\n# import re\n# regix = [\n#     re.compile(p)",
+        "detail": "Advances.text",
+        "documentation": {}
+    },
+    {
+        "label": "text1_line",
+        "kind": 5,
+        "importPath": "Advances.text",
+        "description": "Advances.text",
+        "peekOfCode": "text1_line = text1.splitlines()\ntext2=\"\"\"\nLorem ipsum dolor sit amet, consectetuer adipiscing\nelit. Integer eu lacus accumsan arcu fermentum euismod. Donec\npulvinar, porttitor tellus. Aliquam venenatis. Donec facilisis\npharetra tortor. In nec mauris eget magna consequat\nconvalis. Nam cras vitae mi vitae odio pellentesque interdum. Sed\nconsequat viverra nisl. Suspendisse arcu metus, blandit quis,\nrhoncus ac, pharetra eget, velit. Mauris urna. Morbi nonummy\nmolestie orci. Praesent nisi elit, fringilla ac, suscipit non,",
+        "detail": "Advances.text",
+        "documentation": {}
+    },
+    {
+        "label": "userDir",
+        "kind": 5,
+        "importPath": "creation.snortupgrade",
+        "description": "creation.snortupgrade",
+        "peekOfCode": "userDir = os.getlogin()  ## this get the logged in user\ncreationDir = f\"C:\\\\Users\\\\{userDir}\\\\Desktop\"  ## this go to user desktop\n## creating the group folder where the other folder will be\nfolder = os.path.join(creationDir, \"SnortAMV\")\nos.mkdir(folder)\n## moving into the dir\nos.chdir(folder)\n## checking\nif os.getcwd() == folder:\n    with open(\"main.py\", \"x\") as mainfile:",
+        "detail": "creation.snortupgrade",
+        "documentation": {}
+    },
+    {
+        "label": "creationDir",
+        "kind": 5,
+        "importPath": "creation.snortupgrade",
+        "description": "creation.snortupgrade",
+        "peekOfCode": "creationDir = f\"C:\\\\Users\\\\{userDir}\\\\Desktop\"  ## this go to user desktop\n## creating the group folder where the other folder will be\nfolder = os.path.join(creationDir, \"SnortAMV\")\nos.mkdir(folder)\n## moving into the dir\nos.chdir(folder)\n## checking\nif os.getcwd() == folder:\n    with open(\"main.py\", \"x\") as mainfile:\n        content = mainfile.write(\"## Entry point of the project\")",
+        "detail": "creation.snortupgrade",
+        "documentation": {}
+    },
+    {
+        "label": "folder",
+        "kind": 5,
+        "importPath": "creation.snortupgrade",
+        "description": "creation.snortupgrade",
+        "peekOfCode": "folder = os.path.join(creationDir, \"SnortAMV\")\nos.mkdir(folder)\n## moving into the dir\nos.chdir(folder)\n## checking\nif os.getcwd() == folder:\n    with open(\"main.py\", \"x\") as mainfile:\n        content = mainfile.write(\"## Entry point of the project\")\n    with open(\"setup.py\", \"x\") as setupfile:\n        cont = setupfile.write(\"## Scripts for initial setup and installation\")",
+        "detail": "creation.snortupgrade",
+        "documentation": {}
+    },
+    {
+        "label": "get_desktop_path",
+        "kind": 2,
+        "importPath": "creation.SystemAutoContoller",
+        "description": "creation.SystemAutoContoller",
+        "peekOfCode": "def get_desktop_path():\n    home = Path.home()\n    desktop = home / \"Desktop\"\n    return desktop if desktop.exists() else home\ndef create_project():\n    base_dir = get_desktop_path()\n    project_dir = base_dir / PROJECT_NAME\n    project_dir.mkdir(exist_ok=True)\n    print(f\"[+] Project root: {project_dir}\")\n    for folder, files in STRUCTURE.items():",
+        "detail": "creation.SystemAutoContoller",
+        "documentation": {}
+    },
+    {
+        "label": "create_project",
+        "kind": 2,
+        "importPath": "creation.SystemAutoContoller",
+        "description": "creation.SystemAutoContoller",
+        "peekOfCode": "def create_project():\n    base_dir = get_desktop_path()\n    project_dir = base_dir / PROJECT_NAME\n    project_dir.mkdir(exist_ok=True)\n    print(f\"[+] Project root: {project_dir}\")\n    for folder, files in STRUCTURE.items():\n        folder_path = project_dir / folder\n        folder_path.mkdir(exist_ok=True)\n        for file in files:\n            file_path = folder_path / file",
+        "detail": "creation.SystemAutoContoller",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "creation.SystemAutoContoller",
+        "description": "creation.SystemAutoContoller",
+        "peekOfCode": "def main():\n    if len(sys.argv) == 1:\n        create_project()\nif __name__ == \"__main__\":\n    main()",
+        "detail": "creation.SystemAutoContoller",
+        "documentation": {}
+    },
+    {
+        "label": "PROJECT_NAME",
+        "kind": 5,
+        "importPath": "creation.SystemAutoContoller",
+        "description": "creation.SystemAutoContoller",
+        "peekOfCode": "PROJECT_NAME = \"SystemAutoController\"\nSTRUCTURE = {\n    \"config\": [\"settings.json\"],\n    \"core\": [\n        \"executor.py\",\n        \"monitor.py\",\n        \"process.py\",\n        \"scheduler.py\",\n        \"updater.py\",\n        \"__init__.py\",",
+        "detail": "creation.SystemAutoContoller",
+        "documentation": {}
+    },
+    {
+        "label": "STRUCTURE",
+        "kind": 5,
+        "importPath": "creation.SystemAutoContoller",
+        "description": "creation.SystemAutoContoller",
+        "peekOfCode": "STRUCTURE = {\n    \"config\": [\"settings.json\"],\n    \"core\": [\n        \"executor.py\",\n        \"monitor.py\",\n        \"process.py\",\n        \"scheduler.py\",\n        \"updater.py\",\n        \"__init__.py\",\n    ],",
+        "detail": "creation.SystemAutoContoller",
+        "documentation": {}
+    },
+    {
+        "label": "ROOT_FILES",
+        "kind": 5,
+        "importPath": "creation.SystemAutoContoller",
+        "description": "creation.SystemAutoContoller",
+        "peekOfCode": "ROOT_FILES = [\"controller.py\", \"requirements.txt\", \"README.md\"]\ndef get_desktop_path():\n    home = Path.home()\n    desktop = home / \"Desktop\"\n    return desktop if desktop.exists() else home\ndef create_project():\n    base_dir = get_desktop_path()\n    project_dir = base_dir / PROJECT_NAME\n    project_dir.mkdir(exist_ok=True)\n    print(f\"[+] Project root: {project_dir}\")",
+        "detail": "creation.SystemAutoContoller",
+        "documentation": {}
+    },
+    {
+        "label": "current",
+        "kind": 5,
+        "importPath": "file_eception.automation.shutil.gunti",
+        "description": "file_eception.automation.shutil.gunti",
+        "peekOfCode": "current = os.getcwd()\nprevious = \"C:\\\\Users\\\\DELL\\\\Desktop\\\\turotial\\\\file_eception\\\\automation\"\nfile = os.path.join(previous, \"file_ext.py\")\n# shutil.copy(file, current)\n### coping file content to file \nfile2 = os.path.join(current, \"epriment.txt\")\n# shutil.copy(file, file2)\n# test=shutil.disk_usage(file)\n# print(test)\n# terminal = shutil.get_terminal_size()",
+        "detail": "file_eception.automation.shutil.gunti",
+        "documentation": {}
+    },
+    {
+        "label": "previous",
+        "kind": 5,
+        "importPath": "file_eception.automation.shutil.gunti",
+        "description": "file_eception.automation.shutil.gunti",
+        "peekOfCode": "previous = \"C:\\\\Users\\\\DELL\\\\Desktop\\\\turotial\\\\file_eception\\\\automation\"\nfile = os.path.join(previous, \"file_ext.py\")\n# shutil.copy(file, current)\n### coping file content to file \nfile2 = os.path.join(current, \"epriment.txt\")\n# shutil.copy(file, file2)\n# test=shutil.disk_usage(file)\n# print(test)\n# terminal = shutil.get_terminal_size()\n# print(terminal)",
+        "detail": "file_eception.automation.shutil.gunti",
+        "documentation": {}
+    },
+    {
+        "label": "file",
+        "kind": 5,
+        "importPath": "file_eception.automation.shutil.gunti",
+        "description": "file_eception.automation.shutil.gunti",
+        "peekOfCode": "file = os.path.join(previous, \"file_ext.py\")\n# shutil.copy(file, current)\n### coping file content to file \nfile2 = os.path.join(current, \"epriment.txt\")\n# shutil.copy(file, file2)\n# test=shutil.disk_usage(file)\n# print(test)\n# terminal = shutil.get_terminal_size()\n# print(terminal)\n# forma = shutil.get_unpack_formats()",
+        "detail": "file_eception.automation.shutil.gunti",
+        "documentation": {}
+    },
+    {
+        "label": "file2",
+        "kind": 5,
+        "importPath": "file_eception.automation.shutil.gunti",
+        "description": "file_eception.automation.shutil.gunti",
+        "peekOfCode": "file2 = os.path.join(current, \"epriment.txt\")\n# shutil.copy(file, file2)\n# test=shutil.disk_usage(file)\n# print(test)\n# terminal = shutil.get_terminal_size()\n# print(terminal)\n# forma = shutil.get_unpack_formats()\n# print(forma)\n# huchdir =os.path.join(current, \"hush\", \"hush2\",\"yuy83\",\"teabanicle\")\n# if os.path.exists(huchdir) == True:",
+        "detail": "file_eception.automation.shutil.gunti",
+        "documentation": {}
+    },
+    {
+        "label": "examzip",
+        "kind": 5,
+        "importPath": "file_eception.automation.shutil.gunti",
+        "description": "file_eception.automation.shutil.gunti",
+        "peekOfCode": "examzip = zipfile.ZipFile(\"shutil.zip\")\nprint(f\"\"\"name of files in the zipfile: \\n{examzip.namelist()} , {examzip.getinfo(\"hush/hush2/tar.py\")}\"\"\")",
+        "detail": "file_eception.automation.shutil.gunti",
+        "documentation": {}
+    },
+    {
+        "label": "contents",
+        "kind": 5,
+        "importPath": "stage1.csv.csvfile",
+        "description": "stage1.csv.csvfile",
+        "peekOfCode": "contents = [\n    {\"name\":\"Mark\", \"age\":32, \"lang\":\"python\", \"skill\":\"web development\"},\n    {\"name\":\"John\", \"age\":23, \"lang\":\"Ruby\", \"skill\":\"Devops\"},\n    {\"name\":\"Frank\", \"age\":40, \"lang\":\".NET\", \"skill\":\"System automation\"},\n]\nwith open(\"pro.csv\", \"a\", newline=\"\") as file:\n    \"\"\" This is the pro way of writing to a csv file \"\"\"\n    writer = csv.DictWriter(file, fieldnames=[\"name\",\"age\",\"lang\",\"skill\"])\n    writer.writeheader()\n    writer.writerows(contents)",
+        "detail": "stage1.csv.csvfile",
+        "documentation": {}
+    },
+    {
+        "label": "add",
+        "kind": 5,
+        "importPath": "stage1.lambda&random&math.lambda",
+        "description": "stage1.lambda&random&math.lambda",
+        "peekOfCode": "add = lambda a, b : a+b \nmult = lambda c, d : c * d + d *c\nprint(add(4,6))\nprint(mult(3,2))\nprint(__doc__) ## print the documentation above",
+        "detail": "stage1.lambda&random&math.lambda",
+        "documentation": {}
+    },
+    {
+        "label": "mult",
+        "kind": 5,
+        "importPath": "stage1.lambda&random&math.lambda",
+        "description": "stage1.lambda&random&math.lambda",
+        "peekOfCode": "mult = lambda c, d : c * d + d *c\nprint(add(4,6))\nprint(mult(3,2))\nprint(__doc__) ## print the documentation above",
+        "detail": "stage1.lambda&random&math.lambda",
+        "documentation": {}
+    },
+    {
+        "label": "text",
+        "kind": 5,
+        "importPath": "stage1.lambda&random&math.rand",
+        "description": "stage1.lambda&random&math.rand",
+        "peekOfCode": "text = string.ascii_letters + string.digits + string.punctuation\npassword = \"\".join(random.choice(text) for x in range(16))\nhashied = hashlib.sha256(password.encode(\"utf-8\")).hexdigest()\nprint(\"Password:\", password.strip())\nprint(\"Hashed password\", hashied.strip() )\nprint(len(password))\n\"\"\"\nNew coloring text tip or trick \n>>> print(\"\\033[32m Hello world\")\n Hello world",
+        "detail": "stage1.lambda&random&math.rand",
+        "documentation": {}
+    },
+    {
+        "label": "password",
+        "kind": 5,
+        "importPath": "stage1.lambda&random&math.rand",
+        "description": "stage1.lambda&random&math.rand",
+        "peekOfCode": "password = \"\".join(random.choice(text) for x in range(16))\nhashied = hashlib.sha256(password.encode(\"utf-8\")).hexdigest()\nprint(\"Password:\", password.strip())\nprint(\"Hashed password\", hashied.strip() )\nprint(len(password))\n\"\"\"\nNew coloring text tip or trick \n>>> print(\"\\033[32m Hello world\")\n Hello world\n>>> print(\"\\033[35m Hello world\")",
+        "detail": "stage1.lambda&random&math.rand",
+        "documentation": {}
+    },
+    {
+        "label": "hashied",
+        "kind": 5,
+        "importPath": "stage1.lambda&random&math.rand",
+        "description": "stage1.lambda&random&math.rand",
+        "peekOfCode": "hashied = hashlib.sha256(password.encode(\"utf-8\")).hexdigest()\nprint(\"Password:\", password.strip())\nprint(\"Hashed password\", hashied.strip() )\nprint(len(password))\n\"\"\"\nNew coloring text tip or trick \n>>> print(\"\\033[32m Hello world\")\n Hello world\n>>> print(\"\\033[35m Hello world\")\n Hello world",
+        "detail": "stage1.lambda&random&math.rand",
+        "documentation": {}
+    },
+    {
+        "label": "greating",
+        "kind": 2,
+        "importPath": "stage1.sys.argv.test",
+        "description": "stage1.sys.argv.test",
+        "peekOfCode": "def greating():\n    \"\"\"This function accepts the user name\n    with file eg: test.py Markelson\"\"\"\n    try:\n        detail = sys.argv[1]\n        if len(sys.argv) < 1:\n            print(\"Please put your name\")\n        if detail:\n            print(f\"welcome {detail}\")\n        else:",
+        "detail": "stage1.sys.argv.test",
+        "documentation": {}
+    },
+    {
+        "label": "givinall",
+        "kind": 2,
+        "importPath": "stage1.__name__==__main__.test",
+        "description": "stage1.__name__==__main__.test",
+        "peekOfCode": "def givinall():\n    print(f\"welcome to francis auto free \")\ndef trying():\n    print(\"This is francis ths king of what he does\")\nif __name__ == \"__main__\":\n    trying() \n\"\"\"\nIt make you control which one to run and the one not to\nrun like above i have two function but only one can run \nbecause that is want i want no need of comment a code you can even create",
+        "detail": "stage1.__name__==__main__.test",
+        "documentation": {}
+    },
+    {
+        "label": "trying",
+        "kind": 2,
+        "importPath": "stage1.__name__==__main__.test",
+        "description": "stage1.__name__==__main__.test",
+        "peekOfCode": "def trying():\n    print(\"This is francis ths king of what he does\")\nif __name__ == \"__main__\":\n    trying() \n\"\"\"\nIt make you control which one to run and the one not to\nrun like above i have two function but only one can run \nbecause that is want i want no need of comment a code you can even create\nan anomonous code that run inside with out the user knowing \n\"\"\"",
+        "detail": "stage1.__name__==__main__.test",
+        "documentation": {}
+    },
+    {
+        "label": "Person",
+        "kind": 6,
+        "importPath": "study.rev",
+        "description": "study.rev",
+        "peekOfCode": "class Person:\n    def __init__(self, first_name, last_name, gender, complexion):\n        self.first_name = first_name\n        self.last_name = last_name\n        self.gender = gender\n        self.complexion = complexion\n    def __str__(self):\n        full_name = f\"{self.first_name} {self.last_name}\"\n        return f\"{full_name.title()} is a {self.gender} and {self.complexion}-complexioned person.\"\nclass StudentDetail:",
+        "detail": "study.rev",
+        "documentation": {}
+    },
+    {
+        "label": "StudentDetail",
+        "kind": 6,
+        "importPath": "study.rev",
+        "description": "study.rev",
+        "peekOfCode": "class StudentDetail:\n    def __init__(self, department, grade, level):\n        self.department = department\n        self.grade = grade\n        self.level = level\n    def __str__(self):\n        return (\n            f\"Formal School Details:\\n\"\n            f\"Department: {self.department}\\n\"\n            f\"Grade: {self.grade}\\n\"",
+        "detail": "study.rev",
+        "documentation": {}
+    },
+    {
+        "label": "Student",
+        "kind": 6,
+        "importPath": "study.rev",
+        "description": "study.rev",
+        "peekOfCode": "class Student(Person, StudentDetail):\n    def __init__(self, first_name, last_name, gender, complexion, department, grade, level):\n        Person.__init__(self, first_name, last_name, gender, complexion)\n        StudentDetail.__init__(self, department, grade, level)\n    def __str__(self):\n        return f\"{Person.__str__(self)}\\n{StudentDetail.__str__(self)}\"\n# Create an instance\nnew_student = Student(\"Mark\", \"Hush\", \"male\", \"dark\", \"CS\", \"4th\", \"400\")\n# Print full details\nprint(new_student)",
+        "detail": "study.rev",
+        "documentation": {}
+    },
+    {
+        "label": "new_student",
+        "kind": 5,
+        "importPath": "study.rev",
+        "description": "study.rev",
+        "peekOfCode": "new_student = Student(\"Mark\", \"Hush\", \"male\", \"dark\", \"CS\", \"4th\", \"400\")\n# Print full details\nprint(new_student)",
+        "detail": "study.rev",
+        "documentation": {}
+    },
+    {
+        "label": "Testfunccase",
+        "kind": 6,
+        "importPath": "testing.testfile",
+        "description": "testing.testfile",
+        "peekOfCode": "class Testfunccase(unittest.TestCase):\n    \"\"\"Testin my function\"\"\"\n    def test_details(self):\n        \"\"\"how does the detail function works\"\"\"\n        new_student = userDetails(\"john\",\"mark\", \"Imo\", \"igbo\")\n        self.assertEqual(new_student, ('username: ', 'john mark', 'tribe: ', 'Imo', 'languages: ', ('igbo',)) )\n    def test_second_details(self):\n        \"\"\"how does the detail function works\"\"\"\n        new_student = userDetails(\"Lisa\",\"Jane\", \"Lagos\", \"igbo\",\"english\",\"germany\")\n        self.assertEqual(new_student, ('username: ', 'Lisa Jane', 'tribe: ', 'Lagos', 'languages: ', ('igbo','english', 'germany')) )",
+        "detail": "testing.testfile",
+        "documentation": {}
+    },
+    {
+        "label": "userDetails",
+        "kind": 2,
+        "importPath": "testing.test_app",
+        "description": "testing.test_app",
+        "peekOfCode": "def userDetails(firstname, lastname, tribe , *languages):\n    username = f\"{firstname} {lastname}\"\n    return (\n        \"username: \", username,\n        \"tribe: \", tribe,\n        \"languages: \", languages\n    )\nlanguage = [\"igbo\",\"yoruba\"]\nmark = userDetails(\"john\",\"mark\", \"Imo\", \"igbo\", \"yoruba\",\"ebony\")\n# print(mark)",
+        "detail": "testing.test_app",
+        "documentation": {}
+    },
+    {
+        "label": "language",
+        "kind": 5,
+        "importPath": "testing.test_app",
+        "description": "testing.test_app",
+        "peekOfCode": "language = [\"igbo\",\"yoruba\"]\nmark = userDetails(\"john\",\"mark\", \"Imo\", \"igbo\", \"yoruba\",\"ebony\")\n# print(mark)",
+        "detail": "testing.test_app",
+        "documentation": {}
+    },
+    {
+        "label": "mark",
+        "kind": 5,
+        "importPath": "testing.test_app",
+        "description": "testing.test_app",
+        "peekOfCode": "mark = userDetails(\"john\",\"mark\", \"Imo\", \"igbo\", \"yoruba\",\"ebony\")\n# print(mark)",
+        "detail": "testing.test_app",
+        "documentation": {}
+    },
+    {
+        "label": "log",
+        "kind": 2,
+        "importPath": "zznew.system.log",
+        "description": "zznew.system.log",
+        "peekOfCode": "def log(msg):\n    LOG.open(\"a\").write(f\"{datetime.now()} == {msg} \\n\")\nwhile True:\n    for proc in psutil.process_iter([\"name\", \"cwd\", \"pid\"]):\n        cpu = proc.cpu_percent(interval=1)\n        mem = proc.memory_percent()\n        if cpu > 70:\n            log(f\"High CPU: {proc.info} {cpu}%\")\n        if mem > 75:\n            log(f\"High RAM:{proc.info} {mem}%\")",
+        "detail": "zznew.system.log",
+        "documentation": {}
+    },
+    {
+        "label": "LOG",
+        "kind": 5,
+        "importPath": "zznew.system.log",
+        "description": "zznew.system.log",
+        "peekOfCode": "LOG = Path(\"System.log\")\ndef log(msg):\n    LOG.open(\"a\").write(f\"{datetime.now()} == {msg} \\n\")\nwhile True:\n    for proc in psutil.process_iter([\"name\", \"cwd\", \"pid\"]):\n        cpu = proc.cpu_percent(interval=1)\n        mem = proc.memory_percent()\n        if cpu > 70:\n            log(f\"High CPU: {proc.info} {cpu}%\")\n        if mem > 75:",
+        "detail": "zznew.system.log",
+        "documentation": {}
+    },
+    {
+        "label": "createfile",
+        "kind": 2,
+        "importPath": "zznew.system.run_command",
+        "description": "zznew.system.run_command",
+        "peekOfCode": "def createfile():\n    if not os.path.exists(\"output.txt\"):\n        with open(\"output.txt\",\"x\") as done:\n            done.writelines(\"This the output of the truth\")\ndef version():\n    cmd = subprocess.run([\"python\", \"--version\"], capture_output=True,text=True)\n    if cmd.returncode != 0:\n        print(\"Progam failed\")\n        print(cmd.stderr)\n        with open(\"output.txt\",\"a\") as file:",
+        "detail": "zznew.system.run_command",
+        "documentation": {}
+    },
+    {
+        "label": "version",
+        "kind": 2,
+        "importPath": "zznew.system.run_command",
+        "description": "zznew.system.run_command",
+        "peekOfCode": "def version():\n    cmd = subprocess.run([\"python\", \"--version\"], capture_output=True,text=True)\n    if cmd.returncode != 0:\n        print(\"Progam failed\")\n        print(cmd.stderr)\n        with open(\"output.txt\",\"a\") as file:\n            file.writelines(str(cmd.stderr))\n    else:\n        print(cmd.stdout)\n    with open(\"output.txt\",\"a\") as file:",
+        "detail": "zznew.system.run_command",
+        "documentation": {}
+    },
+    {
+        "label": "netconfig",
+        "kind": 2,
+        "importPath": "zznew.system.run_command",
+        "description": "zznew.system.run_command",
+        "peekOfCode": "def netconfig():\n    if platform.system().lower() == \"windows\":\n        output = [\"ipconfig\"]\n    else:\n        output = [\"ifconfig\"]\n    result = subprocess.run(output, capture_output=True, shell=True, text=True)\n    check = result.returncode\n    erro = result.stderr\n    lines = result.stdout.splitlines()\n    if check != 0:",
+        "detail": "zznew.system.run_command",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "zznew.system.run_command",
+        "description": "zznew.system.run_command",
+        "peekOfCode": "def main():\n    createfile()\n    if len(sys.argv) == 1:\n        version(), netconfig()\n        return\nif __name__ == \"__main__\":\n    main()\n# import platform\n# import subprocess\n# import sys",
+        "detail": "zznew.system.run_command",
+        "documentation": {}
+    },
+    {
+        "label": "Admin",
+        "kind": 6,
+        "importPath": "Admin",
+        "description": "Admin",
+        "peekOfCode": "class Admin:\n    def __init__(self, user):\n        self.user = user\n        self.privileges = []\n    def __str__(self):\n        return self.user\n    def show_privileges(self):\n        if self.user.lower() in [\"admin\", \"root\"]:\n            self.privileges.append(\"You are eligible to edit, delete, and add.\")\n        else:",
+        "detail": "Admin",
+        "documentation": {}
+    },
+    {
+        "label": "user",
+        "kind": 5,
+        "importPath": "Admin",
+        "description": "Admin",
+        "peekOfCode": "user = Admin(\"Admin\")\n# Print the user name\nprint(user)\n# Call the method\nuser.show_privileges()",
+        "detail": "Admin",
+        "documentation": {}
+    },
+    {
+        "label": "h",
+        "kind": 5,
+        "importPath": "turtule",
+        "description": "turtule",
+        "peekOfCode": "h = 0\nfor i in range(75):\n    color(hsv_to_rgb(h, 1, 1))\n    h += 0.014\n    left(1)\n    forward(1)\n    for i in range(2):\n        left(2)\n        circle(140)\n    hideturtle()",
+        "detail": "turtule",
+        "documentation": {}
+    }
+]

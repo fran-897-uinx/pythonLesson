@@ -1,0 +1,19 @@
+| Symbol | Meaning                              |
+| ------ | ------------------------------------ |
+| `-`    | Regular file                         |
+| `d`    | Directory                            |
+| `l`    | Symbolic link                        |
+| `b`    | Block device (e.g., hard drive)      |
+| `c`    | Character device (e.g., serial port) |
+| `s`    | Socket                               |
+| `p`    | Named pipe                           |
+#---------------------------------------------------------------------------------------------------------
+
+special permission bits=========================================
+
+| Bit    | Symbol        | Octal  | Meaning                                  |
+| ------ | ------------- | ------ | ---------------------------------------- |
+| SetUID | `s` on user   | `4xxx` | Run file as owner’s privileges           |
+| SetGID | `s` on group  | `2xxx` | Run file with group privileges           |
+| Sticky | `t` on others | `1xxx` | Only owner can delete files in directory |
+

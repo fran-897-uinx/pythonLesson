@@ -1,0 +1,887 @@
+
+// >>> ben = BareMetalCar(2020, "tesla","r7","black", 19400)
+// >>> ben.battery_percent()
+// enjoy your car friend 1940.0%
+// 970.0%
+// >>> class BareMetalCar(Cars):
+// ...     def __init__(self, year, manufac, model,color, km_hr,):
+// ...         """adapting from the previous class"""
+// ...         super().__init__(year, manufac, model, color, km_hr)
+// ...         self.battery = 0
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+// >>> ben = BareMetalCar(2020, "tesla","r7","black", 19400)
+// >>> ben.battery_percent()
+// enjoy your car friend 1940.0%
+// 100%
+// >>> class Price:
+// ...     def __init__(self, amount=0, model, km_hr):
+// ...         self.amount = amount
+// ...         self.model = model
+// ...         self.km = km_hr
+// ...
+// ...     def telprice(self):
+// ...         if self.km_hr <= 0:
+// ...             self.amount = 20
+// ...         else:
+// ...             self.amount =self.km_hr +20 (self.km_hr/2)
+// ...
+// ...
+//   File "<python-input-176>", line 2
+//     def __init__(self, amount=0, model, km_hr):
+//                                  ^^^^^
+// SyntaxError: parameter without a default follows parameter with a default
+// >>> class Price:
+// ...     def __init__(self, amount, model, km_hr):
+// ...         self.amount = 0
+// ...         self.model = model
+// ...         self.km = km_hr
+// ...
+// ...     def telprice(self):
+// ...         if self.km_hr <= 0:
+// ...             self.amount = 20
+// ...         else:
+// ...             self.amount =self.km_hr +20 (self.km_hr/2)
+// ...
+// <python-input-177>:11: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?
+//   self.amount =self.km_hr +20 (self.km_hr/2)
+// >>> class Price:
+// ...     def __init__(self, amount, model, km_hr):
+// ...         self.amount = 0
+// ...         self.model = model
+// ...         self.km = km_hr
+// ...
+// ...     def telprice(self):
+// ...         if self.km_hr <= 0:
+// >>> class Price:
+// ...     def __init__(self, amount, model, km_hr):
+// ...         self.amount = 0
+// ...         self.model = model
+// ...         self.km = km_hr
+// ...
+// ...     def telprice(self):
+// ...         if self.km_hr <= 0:
+// ...             self.amount = 20
+// ...             print(f"your car price is {self.amount}")
+// ...         else:
+// ...             self.amount =self.km_hr +20 +(self.km_hr/2)
+// ...             print(f"hello your car price is {self.amount}")
+// ...
+// >>> class BareMetalCar(Cars):
+// ...     def __init__(self, year, manufac, model,color, km_hr,):
+// ...         """adapting from the previous class"""
+// ...         super().__init__(year, manufac, model, color, km_hr)
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+// >>>
+// >>> class Cars:
+// ...     def __init__(self, year, manufac, model, color, km_hr):
+// ...         self.year = year
+// ...         self.manufac = manufac
+// ...         self.model = model
+// ...         self.color = color
+// ...         self.km_hr = km_hr
+// ...         self.demometer = 0
+// ...     def discribe_car(self):
+// ...         carName = f"{self.year} {self.manufac} {self.color} {self.model} {self.demometer}"
+// ...         print(carName)
+// ...     def demeter(self):
+// ...         if self.km_hr > 100:
+// ...             self.demometer = (self.km_hr*10)/self.km_hr**self.demometer/60
+// ...         else:
+// ...             self.demometer = self.demometer + self.km_hr/10*2/self.km_hr
+// ...         print(f"{self.manufac} {self.model} has {self.demometer} on milles")
+// ...     def change_demo(self, new_demo):
+// ...         if self.demometer >= new_demo:
+// ...             self.demometer = new_demo
+// ...         else:
+// ...             self.demometer = self.demometer + 1
+// ...
+// >>>
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400)
+// Traceback (most recent call last):
+//   File "<python-input-191>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400)
+//   File "<python-input-187>", line 6, in __init__
+//     self.price = Price()
+//                  ~~~~~^^
+// TypeError: Price.__init__() missing 3 required positional arguments: 'amount', 'model', and 'km_hr'
+// >>> class BareMetalCar(Cars,Price):
+// ...     def __init__(self, year, manufac, model,color, km_hr, amount, model, km_hr):
+// ...         """adapting from the previous class"""
+// ...         super().__init__(year, manufac, model, color, km_hr)
+// ...         super().__init__(amount, model, km_hr)
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// >>>
+// >>>
+// >>> class BareMetalCar(Cars,Price):
+// ...     def __init__(self, year, manufac, model,color, km_hr, amount, models, km):
+// ...         """adapting from the previous class"""
+// ...         super().__init__(year, manufac, model, color, km_hr)
+// ...         super().__init__(amount, models, km)
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+// >>>
+// >>> class Price:
+// ...     def __init__(self, amount, models, km):
+// ...         self.amount = 0
+// ...         self.models = models
+// ...         self.km = km
+// ...
+// ...     def telprice(self):
+// ...         if self.km <= 0:
+// ...             self.amount = 20
+// ...             print(f"your car price is {self.amount}")
+// ...         else:
+// ...             self.amount =self.km +20 +(self.km/2)
+// ...             print(f"hello your car price is {self.amount}")
+// ...
+// >>>
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400,)
+// Traceback (most recent call last):
+//   File "<python-input-202>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400,)
+// TypeError: BareMetalCar.__init__() missing 3 required positional arguments: 'amount', 'models', and 'km'
+// >>> class Price:
+// ...     def __init__(self, models, km):
+// ...         self.amount = 0
+// ...         self.models = models
+// ...         self.km = km
+// ...
+// ...     def telprice(self):
+// ...         if self.km <= 0:
+// ...             self.amount = 20
+// ...             print(f"your car price is {self.amount}")
+// ...         else:
+// ...             self.amount =self.km +20 +(self.km/2)
+// ...             print(f"hello your car price is {self.amount}")
+// ...
+// >>> class Price:
+// ...     def __init__(self,km):
+// ...         self.amount = 0
+// ...         self.km = km
+// ...
+// ...     def telprice(self):
+// ...         if self.km <= 0:
+// ...             self.amount = 20
+// ...             print(f"your car price is {self.amount}")
+// ...         else:
+// ...             self.amount =self.km +20 +(self.km/2)
+// ...             print(f"hello your car price is {self.amount}")
+// ...
+// >>>
+// >>> class Cars:
+// ...     def __init__(self, year, manufac, model, color, km_hr):
+// ...         self.year = year
+// ...         self.manufac = manufac
+// ...         self.model = model
+// ...         self.color = color
+// ...         self.km_hr = km_hr
+// ...         self.demometer = 0
+// ...     def discribe_car(self):
+// ...         carName = f"{self.year} {self.manufac} {self.color} {self.model} {self.demometer}"
+// ...         print(carName)
+// ...     def demeter(self):
+// ...         if self.km_hr > 100:
+// ...             self.demometer = (self.km_hr*10)/self.km_hr**self.demometer/60
+// ...         else:
+// ...             self.demometer = self.demometer + self.km_hr/10*2/self.km_hr
+// ...         print(f"{self.manufac} {self.model} has {self.demometer} on milles")
+// ...     def change_demo(self, new_demo):
+// ...         if self.demometer >= new_demo:
+// ...             self.demometer = new_demo
+// ...         else:
+// ...             self.demometer = self.demometer + 1
+// ...
+// >>>
+// >>> class BareMetalCar(Cars,Price):
+// ...     def __init__(self, year, manufac, model, color, km_hr, models, km):
+// ...         """adapting from the previous class"""
+// ...         Cars.__init__(self, year, manufac, model, color, km_hr)
+// ...         Price.__init__(self, models, km)
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+// >>>
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400, "fr4", 400)
+// Traceback (most recent call last):
+//   File "<python-input-218>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400, "fr4", 400)
+//   File "<python-input-216>", line 5, in __init__
+//     Price.__init__(self, models, km)
+//     ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+// TypeError: Price.__init__() takes 2 positional arguments but 3 were given
+// >>> class BareMetalCar(Cars,Price):
+// ...     def __init__(self, year, manufac, model, color, km_hr, models, km):
+// ...         """adapting from the previous class"""
+// ...         Cars.__init__(self, year, manufac, model, color, km_hr)
+// ...         Price.__init__(models, km)
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+// >>>
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400, "fr4", 400)
+// Traceback (most recent call last):
+//   File "<python-input-221>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400, "fr4", 400)
+//   File "<python-input-219>", line 5, in __init__
+//     Price.__init__(models, km)
+//     ~~~~~~~~~~~~~~^^^^^^^^^^^^
+//   File "<python-input-212>", line 3, in __init__
+//     self.amount = 0
+//     ^^^^^^^^^^^
+// AttributeError: 'str' object has no attribute 'amount' and no __dict__ for setting new attributes. Did you mean: 'count'?
+// >>> class Price:
+// ...     def __init__(self, km, amount=0):
+// ...         self.amount = amount
+// ...         self.km = km
+// ...
+// ...     def telprice(self):
+// ...         if self.km <= 0:
+// ...             self.amount = 20
+// ...             print(f"your car price is {self.amount}")
+// ...         else:
+// ...             self.amount =self.km +20 +(self.km/2)
+// ...             print(f"hello your car price is {self.amount}")
+// ...
+// >>>
+// >>> item = Price(500,)
+// >>> item.telprice()
+// hello your car price is 770.0
+// >>>
+// >>>
+// >>>
+// >>> class BareMetalCar(Cars,Price):
+// ...     def __init__(self, year, manufac, model, color, km_hr, models, km):
+// ...         """adapting from the previous class"""
+// ...         Cars.__init__(self, year, manufac, model, color, km_hr)
+// ...         Price.__init__(km, amount=0)
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+// >>>
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400, "fr4", 400)
+// Traceback (most recent call last):
+//   File "<python-input-231>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400, "fr4", 400)
+//   File "<python-input-229>", line 5, in __init__
+//     Price.__init__(km, amount=0)
+//     ~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+// TypeError: Price.__init__() missing 1 required positional argument: 'km'
+// >>> class BareMetalCar(Cars,Price):
+// ...     def __init__(self, year, manufac, model, color, km_hr, models, km):
+// ...         """adapting from the previous class"""
+// ...         Cars.__init__(self, year, manufac, model, color, km_hr)
+// ...         Price.__init__(km, amount)
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4")
+// Traceback (most recent call last):
+//   File "<python-input-233>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4")
+// TypeError: BareMetalCar.__init__() missing 4 required positional arguments: 'color', 'km_hr', 'models', and 'km'
+// >>> class BareMetalCar(Cars,Price):
+// ...     def __init__(self, year, manufac, model, color, km_hr, km):
+// ...         """adapting from the previous class"""
+// ...         Cars.__init__(self, year, manufac, model, color, km_hr)
+// ...         Price.__init__(km, amount=0)
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+// >>>
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4")
+// Traceback (most recent call last):
+//   File "<python-input-236>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4")
+// TypeError: BareMetalCar.__init__() missing 3 required positional arguments: 'color', 'km_hr', and 'km'
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4","graygold",600,600)
+// Traceback (most recent call last):
+//   File "<python-input-237>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4","graygold",600,600)
+//   File "<python-input-234>", line 5, in __init__
+//     Price.__init__(km, amount=0)
+//     ~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+// TypeError: Price.__init__() missing 1 required positional argument: 'km'
+// >>> class BareMetalCar(Cars,Price):
+// ...     def __init__(self, year, manufac, model, color, km_hr, km):
+// ...         """adapting from the previous class"""
+// ...         Cars.__init__(self, year, manufac, model, color, km_hr)
+// ...         Price.__init__(self, amount=0, km)
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+//   File "<python-input-238>", line 5
+//     Price.__init__(self, amount=0, km)
+//                                      ^
+// SyntaxError: positional argument follows keyword argument
+// >>> class BareMetalCar(Cars,Price):
+// ...     def __init__(self, year, manufac, model, color, km_hr, km):
+// ...         """adapting from the previous class"""
+// ...         Cars.__init__(self, year, manufac, model, color, km_hr)
+// ...         Price.__init__(amount=0, km )
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+//   File "<python-input-239>", line 5
+//     Price.__init__(amount=0, km )
+//                                 ^
+// SyntaxError: positional argument follows keyword argument
+// >>> class BareMetalCar(Cars,Price):
+// ...     def __init__(self, year, manufac, model, color, km_hr, km):
+// ...         """adapting from the previous class"""
+// ...         Cars.__init__(self, year, manufac, model, color, km_hr)
+// ...         Price.__init__(amount=0, km )
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+//   File "<python-input-240>", line 5
+//     Price.__init__(amount=0, km )
+//                                 ^
+// SyntaxError: positional argument follows keyword argument
+// >>> class BareMetalCar(Cars,Price):
+// ...     def __init__(self, year, manufac, model, color, km_hr, km):
+// ...         """adapting from the previous class"""
+// ...         Cars.__init__(self, year, manufac, model, color, km_hr)
+// ...         Price.__init__(amount=0, km=0)
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+// >>>
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400, "fr4", 400)
+// Traceback (most recent call last):
+//   File "<python-input-243>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400, "fr4", 400)
+// TypeError: BareMetalCar.__init__() takes 7 positional arguments but 8 were given
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400, "fr4",km=300)
+// Traceback (most recent call last):
+//   File "<python-input-244>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400, "fr4",km=300)
+// TypeError: BareMetalCar.__init__() got multiple values for argument 'km'
+// >>> class Price:
+// ...     def __init__(self, km):
+// ...         self.amount = 0
+// ...         self.km = km
+// ...
+// ...     def telprice(self):
+// ...         if self.km <= 0:
+// ...             self.amount = 20
+// ...             print(f"your car price is {self.amount}")
+// ...         else:
+// ...             self.amount =self.km +20 +(self.km/2)
+// ...             print(f"hello your car price is {self.amount}")
+// ...
+// >>>
+// >>>
+// >>> class BareMetalCar(Cars,Price):
+// ...     def __init__(self, year, manufac, model, color, km_hr, km):
+// ...         """adapting from the previous class"""
+// ...         Cars.__init__(self, year, manufac, model, color, km_hr)
+// ...         Price.__init__(km)
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+// >>>
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400, "fr4",km=300)
+// Traceback (most recent call last):
+//   File "<python-input-250>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400, "fr4",km=300)
+// TypeError: BareMetalCar.__init__() got multiple values for argument 'km'
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400, "fr4",900)
+// Traceback (most recent call last):
+//   File "<python-input-251>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400, "fr4",900)
+// TypeError: BareMetalCar.__init__() takes 7 positional arguments but 8 were given
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400, "fr4")
+// Traceback (most recent call last):
+//   File "<python-input-252>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4", "goldblack", 400, "fr4")
+//   File "<python-input-248>", line 5, in __init__
+//     Price.__init__(km)
+//     ~~~~~~~~~~~~~~^^^^
+// TypeError: Price.__init__() missing 1 required positional argument: 'km'
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "graygold", 600, 600)
+// Traceback (most recent call last):
+//   File "<python-input-253>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4", "graygold", 600, 600)
+//   File "<python-input-248>", line 5, in __init__
+//     Price.__init__(km)
+//     ~~~~~~~~~~~~~~^^^^
+// TypeError: Price.__init__() missing 1 required positional argument: 'km'
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "graygold", 600, 600, 900)
+// Traceback (most recent call last):
+//   File "<python-input-254>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4", "graygold", 600, 600, 900)
+// TypeError: BareMetalCar.__init__() takes 7 positional arguments but 8 were given
+// >>> class BareMetalCar(Cars,Price):
+// ...     def __init__(self, year, manufac, model, color, km_hr):
+// ...         """adapting from the previous class"""
+// ...         Cars.__init__(self, year, manufac, model, color, km_hr)
+// ...         Price.__init__(km)
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+// >>>
+// >>>
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "graygold", 600)
+// Traceback (most recent call last):
+//   File "<python-input-258>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4", "graygold", 600)
+//   File "<python-input-255>", line 5, in __init__
+//     Price.__init__(km)
+//                    ^^
+// NameError: name 'km' is not defined
+// >>> class Price:
+// ...     def __init__(self, km):
+// ...         self.amount = 0
+// ...         self.km = 400
+// ...
+// ...     def telprice(self):
+// ...         if self.km <= 0:
+// ...             self.amount = 20
+// ...             print(f"your car price is {self.amount}")
+// ...         else:
+// ...             self.amount =self.km +20 +(self.km/2)
+// ...             print(f"hello your car price is {self.amount}")
+// ...
+// >>>
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "graygold", 600)
+// Traceback (most recent call last):
+//   File "<python-input-261>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4", "graygold", 600)
+//   File "<python-input-255>", line 5, in __init__
+//     Price.__init__(km)
+//                    ^^
+// NameError: name 'km' is not defined
+// >>> class BareMetalCar(Cars):
+// ...     def __init__(self, year, manufac, model, color, km_hr):
+// ...         """adapting from the previous class"""
+// ...         Cars.__init__(self, year, manufac, model, color, km_hr)
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+// >>>
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "graygold", 600)
+// Traceback (most recent call last):
+//   File "<python-input-264>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4", "graygold", 600)
+//   File "<python-input-262>", line 6, in __init__
+//     self.price = Price()
+//                  ~~~~~^^
+// TypeError: Price.__init__() missing 1 required positional argument: 'km'
+// >>> class Price:
+// ...     def __init__(self):
+// ...         self.amount = 0
+// ...         self.km = 400
+// ...
+// ...     def telprice(self):
+// ...         if self.km <= 0:
+// ...             self.amount = 20
+// ...             print(f"your car price is {self.amount}")
+// ...         else:
+// ...             self.amount =self.km +20 +(self.km/2)
+// ...             print(f"hello your car price is {self.amount}")
+// ...
+// >>>
+// >>> class BareMetalCar(Cars):
+// ...     def __init__(self, year, manufac, model, color, km_hr):
+// ...         """adapting from the previous class"""
+// ...         Cars.__init__(self, year, manufac, model, color, km_hr)
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+// >>>
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "graygold", 600)
+// >>>
+// >>> class Price:
+// ...     def __init__(self, km):
+// ...         self.amount = 0
+// ...         self.km = km
+// ...
+// ...     def telprice(self):
+// ...         if self.km <= 0:
+// ...             self.amount = 20
+// ...             print(f"your car price is {self.amount}")
+// ...         else:
+// ...             self.amount =self.km +20 +(self.km/2)
+// ...             print(f"hello your car price is {self.amount}")
+// ...
+// >>>
+// >>> class BareMetalCar(Cars):
+// ...     def __init__(self, year, manufac, model, color, km_hr):
+// ...         """adapting from the previous class"""
+// ...         Cars.__init__(self, year, manufac, model, color, km_hr)
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+// >>>
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "graygold", 600)
+// Traceback (most recent call last):
+//   File "<python-input-275>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4", "graygold", 600)
+//   File "<python-input-273>", line 6, in __init__
+//     self.price = Price()
+//                  ~~~~~^^
+// TypeError: Price.__init__() missing 1 required positional argument: 'km'
+// >>> class BareMetalCar(Cars):
+// ...     def __init__(self, year, manufac, model, color, km_hr):
+// ...         """adapting from the previous class"""
+// ...         Cars.__init__(self, year, manufac, model, color, km_hr)
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+// >>>
+// >>> class Price:
+// ...     def __init__(self, km):
+// ...         self.amount = 0
+// ...         self.km = km
+// ...
+// ...     def telprice(self):
+// ...         if self.km <= 0:
+// ...             self.amount = 20
+// ...             print(f"your car price is {self.amount}")
+// ...         else:
+// ...             self.amount =self.km +20 +(self.km/2)
+// ...             print(f"hello your car price is {self.amount}")
+// ...
+// >>>
+// >>> class BareMetalCar(Cars):
+// ...     def __init__(self, year, manufac, model, color, km_hr):
+// ...         """adapting from the previous class"""
+// ...         Cars.__init__(self, year, manufac, model, color, km_hr)
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+// >>>
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "graygold", 600)
+// Traceback (most recent call last):
+//   File "<python-input-282>", line 1, in <module>
+//     volvo = BareMetalCar(2018, "Bugatti","fr4", "graygold", 600)
+//   File "<python-input-280>", line 6, in __init__
+//     self.price = Price()
+//                  ~~~~~^^
+// TypeError: Price.__init__() missing 1 required positional argument: 'km'
+// >>> class Price:
+// ...     def __init__(self):
+// ...         self.amount = 0
+// ...         self.km = 400
+// ...
+// ...     def telprice(self):
+// ...         if self.km <= 0:
+// ...             self.amount = 20
+// ...             print(f"your car price is {self.amount}")
+// ...         else:
+// ...             self.amount =self.km +20 +(self.km/2)
+// ...             print(f"hello your car price is {self.amount}")
+// ...
+// >>>
+// >>> class BareMetalCar(Cars):
+// ...     def __init__(self, year, manufac, model, color, km_hr):
+// ...         """adapting from the previous class"""
+// ...         Cars.__init__(self, year, manufac, model, color, km_hr)
+// ...         self.battery = 0
+// ...         self.price = Price()
+// ...     def battery_percent(self):
+// ...         if self.km_hr <= 0:
+// ...             self.battery =0
+// ...             print(f"hello please charge your car it is {self.battery}%")
+// ...         elif self.km_hr > 0 and self.km_hr < 250:
+// ...             self.battery = self.km_hr/10
+// ...             print(f"hello your battery is low thats why you slow {self.battery}%")
+// ...         else:
+// ...              self.battery = self.km_hr/10
+// ...              print(f"enjoy your car friend {self.battery}%")
+// ...              if self.battery > 100:
+// ...                  self.battery = 100
+// ...                  print(f"{self.battery}%")
+// ...
+// >>>
+// >>> volvo = BareMetalCar(2018, "Bugatti","fr4", "graygold", 600)
+// >>> volvo.price.telprice()
+// hello your car price is 620.0
+// >>>
+
+// > import os, sys, sqlite3
+// >>>
+// >>> os.getcwd()
+// 'C:\\Users\\DELL\\Desktop\\SnortAMV'
+// >>> os.chdir("testingdb")
+// >>> os.getcwd()
+// 'C:\\Users\\DELL\\Desktop\\SnortAMV\\testingdb'
+// >>> open("test.db", "x")
+// <_io.TextIOWrapper name='test.db' mode='x' encoding='cp1252'>
+// >>> os.listdir()
+// ['test.db']
+// >>> con = sqlite3.connect("test.db")
+// >>> os.listdir()
+// ['test.db']
+// >>> con = sqlite3.connect("test.db")
+// >>> com = con.cursor()
+// >>> com.execute("create table user(username, Fullname, Password)")
+// <sqlite3.Cursor object at 0x0000016126D4ED40>
+// >>> com.execute("insert into user values (?,?,?)",("mark","Leo","1234abcd"))
+// <sqlite3.Cursor object at 0x0000016126D4ED40>
+// >>> com.execute("select * from user"))
+//   File "<python-input-130>", line 1
+//     com.execute("select * from user"))
+//                                      ^
+// SyntaxError: unmatched ')'
+// >>> com.execute("select * from user")
+// <sqlite3.Cursor object at 0x0000016126D4ED40>
+// >>> for row in com.execute("select * from user"):
+// ...     print(row)
+// ...
+// ('mark', 'Leo', '1234abcd')
+// >>> com.close()
+// >>>

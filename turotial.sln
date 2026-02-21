@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Csharp", "Csharp", "{B41BF331-FCCB-2ADF-CDB6-767964B34647}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FirstApp", "Csharp\FirstApp\FirstApp.csproj", "{6B04B9AE-046E-A856-F31F-6376CBCCF3AB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6B04B9AE-046E-A856-F31F-6376CBCCF3AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B04B9AE-046E-A856-F31F-6376CBCCF3AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B04B9AE-046E-A856-F31F-6376CBCCF3AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B04B9AE-046E-A856-F31F-6376CBCCF3AB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6B04B9AE-046E-A856-F31F-6376CBCCF3AB} = {B41BF331-FCCB-2ADF-CDB6-767964B34647}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {10905464-2B37-4565-84CA-6704C7834869}
+	EndGlobalSection
+EndGlobal
